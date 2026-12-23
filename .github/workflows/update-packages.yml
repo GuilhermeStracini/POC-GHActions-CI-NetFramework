@@ -98,7 +98,7 @@ jobs:
           ref: features/update_dependencies_${{ github.run_number }}
 
       - name: Create pull request
-        uses: devops-infra/action-pull-request@1d8aa3c4a6060a1410641f700f91353af65cc94b # v1.4.0
+        uses: devops-infra/action-pull-request@ab8ee19ab00ab23cb737a2430ea03be72b3516da # v1.4.1
         with:
           github_token: ${{ steps.generate_token.outputs.token }}
           source_branch: features/update_dependencies_${{ github.run_number }}
